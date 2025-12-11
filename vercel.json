@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "name": "meat-delivery-architecture",
+  "name": "5-months-plan-for-meat",
   "builds": [
     {
-      "src": "index.html",
+      "src": "5-month-plan.html",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "/index.html"
+      "dest": "/5-month-plan.html"
     }
   ]
 }
